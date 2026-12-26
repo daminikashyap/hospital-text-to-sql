@@ -28,3 +28,6 @@ Python, Streamlit, Google Gemini API, SQLite, sqlglot
 - Learning project, not ready for real patient data
 - No user login or activity logs yet
 - AI answers can be wrong; more accuracy tests are needed
+
+# Hospital Data Assistant
+**Live demo:** [Try the app](https://hospital-text-to-sql-wcj7yz84ndeyoiekhavrq8.streamlit.app/)
